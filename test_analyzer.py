@@ -19,3 +19,5 @@ def check_analyzer(analyzer: CodeAnalyzer) -> None:
 
 # Run the check.
 check_analyzer(analyzer)
+
+print("")
