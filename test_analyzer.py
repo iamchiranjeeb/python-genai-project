@@ -21,3 +21,4 @@ def check_analyzer(analyzer: CodeAnalyzer) -> None:
 check_analyzer(analyzer)
 
 print("")
+print("")
