@@ -24,7 +24,6 @@
 
 # print(response.content)
 
-
 from backend import get_strctured_llm
 
 llm = get_strctured_llm()
