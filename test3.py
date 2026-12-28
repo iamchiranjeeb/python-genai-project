@@ -47,3 +47,8 @@ result = llm.invoke(
 
 print(result)
 print(type(result))
+
+
+
+if __name__ == "__main__":
+    ...
