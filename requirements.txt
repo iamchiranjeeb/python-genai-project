@@ -1,0 +1,27 @@
+
+# API backend
+fastapi
+uvicorn[standard]
+
+# LLM and multi-agent orchestration
+langchain
+langgraph
+langchain-nvidia-ai-endpoints
+tree-sitter
+tree-sitter-javascript
+tree-sitter-typescript
+
+# Request and response validation
+pydantic
+
+# Environment variables and API key management
+python-dotenv
+
+# Static code analysis
+ruff
+bandit
+
+# Automated testing
+pytest
+pytest-asyncio
+httpx
